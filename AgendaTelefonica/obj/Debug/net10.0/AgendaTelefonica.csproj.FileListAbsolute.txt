@@ -1,0 +1,16 @@
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\bin\Debug\net10.0\AgendaTelefonica.exe
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\bin\Debug\net10.0\AgendaTelefonica.deps.json
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\bin\Debug\net10.0\AgendaTelefonica.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\bin\Debug\net10.0\AgendaTelefonica.runtimeconfig.dev.json
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\bin\Debug\net10.0\AgendaTelefonica.dll
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\bin\Debug\net10.0\AgendaTelefonica.pdb
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.dll
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\refint\AgendaTelefonica.dll
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.pdb
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTelefonica.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\ref\AgendaTelefonica.dll
+C:\Users\PC\OneDrive\Desktop\PERSONAL\UEA\Semestre 3\Bloque 1\2_Estructura de datos\Proyectos\AgendaTelefonica\obj\Debug\net10.0\AgendaTe.230592C7.Up2Date

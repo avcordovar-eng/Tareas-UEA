@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "YidoAf+M1+U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\OneDrive\\Desktop\\PERSONAL\\UEA\\Semestre 3\\Bloque 1\\2_Estructura de datos\\Proyectos\\AgendaTelefonica\\AgendaTelefonica.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.16\\microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.16\\microsoft.windowsdesktop.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.16\\microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.16\\microsoft.netcore.app.host.win-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
